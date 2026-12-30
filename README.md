@@ -38,6 +38,6 @@ cp -a applet.js metadata.json settings-schema.json stylesheet.css icon.png icon.
 ```
 
 Then open **System Settings > Applets**, find **SilkBar**, and add it to a panel. If it does not appear, log out and back in.
-## Reccommended Usage (optional)
+## Recommended Usage (optional)
 1. Set top panel height to ~25
 2. Place applet in top left & configure code as you wish!
